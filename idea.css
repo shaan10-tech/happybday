@@ -1,0 +1,83 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+  p{
+    margin-bottom:20px;
+  }
+
+  img{
+    margin-top:20px;
+    margin-bottom:20px;
+
+  }
+
+body {
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+background: linear-gradient(135deg, #dc7496, #ad84e9, #e6af8d);
+font-family: Georgia, serif;
+padding: 20px;
+}
+
+.birthday-card {
+max-width: 550px;
+width: 100%;
+padding: 55px 30px;
+text-align: center;
+background: rgba(226, 136, 136, 0.75);
+border: 1px solid white;
+border-radius: 25px;
+box-shadow: 0 15px 45px rgba(180, 130, 160, 0.15);
+}
+
+.small-text {
+color: #732048;
+letter-spacing: 4px;
+font-size: 11px;
+}
+
+h1 {
+color: #ce1974;
+font-size: 42px;
+margin: 25px 0;
+}
+
+.flower {
+font-size: 65px;
+margin: 15px;
+}
+
+.message {
+color: #91277e;
+line-height: 1.8;
+font-size: 17px;
+}
+
+.subtitle {
+color: #99096b;
+margin: 20px 0 30px;
+font-style: italic;
+}
+
+button {
+background: #6c2c4b;
+color: rgb(249, 163, 163);
+border: none;
+padding: 15px 30px;
+border-radius: 30px;
+font-size: 15px;
+cursor: pointer;
+transition: 0.3s;
+}
+
+button:hover {
+background: #a0175d;
+transform: scale(1.05); }
+.hidden { display: none; }
+#surprise { margin-top: 30px; color: #b66d91; line-height: 1.8; }
+footer { margin-top: 45px; color: #c39ab0; font-size: 13px; }
